@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(198, 207, 207);
+}
+.container{
+    text-align: center;
+    border: 1px solid salmon;
+    border-radius: 15px;
+    justify-content: space-between;
+    object-fit: cover;
+    padding: 25px;
+    margin: 25px;
+}
+.card{
+    border: 1px solid salmon;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    margin: 25px;
+    max-height: 300px;
+    width: 100%;
+}
+.img{
+    box-sizing: border-box;
+    border: 1px solid salmon;
+    border-radius: 15px;
+    max-height: 300px;
+    width: 100%;
+}
